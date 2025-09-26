@@ -1,0 +1,8 @@
+requests==2.31.0
+beautifulsoup4==4.12.2
+pillow>=9.0.0
+pytesseract>=0.3.10
+easyocr>=1.6.0
+paddlepaddle>=2.4.0
+paddleocr>=2.6.0
+numpy>=1.21.0
