@@ -1,0 +1,61 @@
+# StockCharts automated download schedule
+# Runs Monday-Friday at specified times (Pacific Time)
+# Format: minute hour day month day-of-week command
+
+# Project directory
+PROJ_DIR=/Users/kailu/Desktop/Projects/ocr
+PYTHON=/Library/Frameworks/Python.framework/Versions/3.9/bin/python3
+
+# 11:51 AM PT
+51 11 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 11:54 AM PT
+54 11 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 12:30 PM PT
+30 12 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 12:45 PM PT
+45 12 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 12:50 PM PT
+50 12 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 12:55 PM PT
+55 12 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 12:57 PM PT
+57 12 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:00 PM PT
+0 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:03 PM PT
+3 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:05 PM PT
+5 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:08 PM PT
+8 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:10 PM PT
+10 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:12 PM PT
+12 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 1:30 PM PT
+30 13 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 3:00 PM PT
+0 15 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 5:00 PM PT
+0 17 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 6:00 PM PT
+0 18 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1
+
+# 7:00 PM PT
+0 19 * * 1-5 cd $PROJ_DIR && $PYTHON $PROJ_DIR/download_chart.py --input $PROJ_DIR/chart_urls.txt >> $PROJ_DIR/logs/cron.log 2>&1

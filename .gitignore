@@ -70,5 +70,12 @@ temp_*
 *.jpg
 *.jpeg
 
+# Results folder (downloaded charts)
+results/
+
+# Logs
+logs/
+*.log
+
 # Claude files
 .claude/

@@ -1,0 +1,220 @@
+====================================================================================================
+BATCH OCR COMPARISON REPORT - Symbol Only Charts (Last/Close)
+====================================================================================================
+Generated: 2025-12-26 12:05:53
+
+Total Images Processed: 154
+  - NAAD only charts: 77
+  - NYAD only charts: 77
+  - Before 1 PM (Last): 64
+  - At/After 1 PM (Close): 90
+  - Successfully processed: 154
+  - Failed/Errors: 0
+
+OVERALL MATCH STATISTICS (Normalized Values):
+  Perfect Matches (3/3 indicators): 151 images (98.1%)
+  Partial Matches (1-2/3 indicators): 3 images (1.9%)
+
+INDICATOR-LEVEL ACCURACY:
+  Date            154/154 match (100.0%)
+  Symbol Daily    153/154 match (99.4%)
+  Last/Close      103/105 match (98.1%)
+
+====================================================================================================
+FILES WITH DIFFERENCES (3 files)
+====================================================================================================
+
+[1] results/20251217_115101/NYAD only.png
+    Timestamp: 2025-12-17 11:51:01 (Before 1 PM)
+    Looking for: Last
+    Match Rate: 1/2 (50.0%)
+    Mismatched Indicators: symbol_daily
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NYAD (Daily) -236.00        $NYAD (Daily)-236.00         ✗    
+    Last/Close      Last -236.00                 NOT FOUND                    ✗    
+
+[2] results/20251217_125001/NAAD only.png
+    Timestamp: 2025-12-17 12:50:01 (Before 1 PM)
+    Looking for: Last
+    Match Rate: 2/3 (66.7%)
+    Mismatched Indicators: last
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1471.00       $NAAD (Daily) -1471.00       ✓    
+    Last/Close      Last -                       Last -1471.00                ✗    
+
+[3] results/20251217_130801/NAAD only.png
+    Timestamp: 2025-12-17 13:08:01 (At/After 1 PM)
+    Looking for: Close
+    Match Rate: 2/3 (66.7%)
+    Mismatched Indicators: last
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1599.00       $NAAD (Daily) -1599.00       ✓    
+    Last/Close      Close -                      Close -1599.00               ✗    
+
+====================================================================================================
+PERFECT MATCHES (151 files)
+====================================================================================================
+
+All 3 indicators matched between Azure and Google Cloud Vision.
+
+Files:
+  - results/20251216_111508/NAAD only.png
+  - results/20251216_111508/NYAD only.png
+  - results/20251216_113253/NAAD only.png
+  - results/20251216_113253/NYAD only.png
+  - results/20251216_114525/NAAD only.png
+  - results/20251216_114525/NYAD only.png
+  - results/20251216_115215/NAAD only.png
+  - results/20251216_115215/NYAD only.png
+  - results/20251216_115401/NAAD only.png
+  - results/20251216_115401/NYAD only.png
+  - results/20251216_123001/NAAD only.png
+  - results/20251216_123001/NYAD only.png
+  - results/20251216_124501/NAAD only.png
+  - results/20251216_124501/NYAD only.png
+  - results/20251216_125000/NAAD only.png
+  - results/20251216_125000/NYAD only.png
+  - results/20251216_125500/NAAD only.png
+  - results/20251216_125500/NYAD only.png
+  - results/20251216_125701/NAAD only.png
+  - results/20251216_125701/NYAD only.png
+  - results/20251216_130001/NAAD only.png
+  - results/20251216_130001/NYAD only.png
+  - results/20251216_130301/NAAD only.png
+  - results/20251216_130301/NYAD only.png
+  - results/20251216_130501/NAAD only.png
+  - results/20251216_130501/NYAD only.png
+  - results/20251216_130800/NAAD only.png
+  - results/20251216_130800/NYAD only.png
+  - results/20251216_131000/NAAD only.png
+  - results/20251216_131000/NYAD only.png
+  - results/20251216_131201/NAAD only.png
+  - results/20251216_131201/NYAD only.png
+  - results/20251216_133001/NAAD only.png
+  - results/20251216_133001/NYAD only.png
+  - results/20251216_150001/NAAD only.png
+  - results/20251216_150001/NYAD only.png
+  - results/20251216_170001/NAAD only.png
+  - results/20251216_170001/NYAD only.png
+  - results/20251216_180001/NAAD only.png
+  - results/20251216_180001/NYAD only.png
+  - results/20251216_190002/NAAD only.png
+  - results/20251216_190002/NYAD only.png
+  - results/20251217_105532/NAAD only.png
+  - results/20251217_105532/NYAD only.png
+  - results/20251217_115101/NAAD only.png
+  - results/20251217_115401/NAAD only.png
+  - results/20251217_115401/NYAD only.png
+  - results/20251217_123001/NAAD only.png
+  - results/20251217_123001/NYAD only.png
+  - results/20251217_124501/NAAD only.png
+  - results/20251217_124501/NYAD only.png
+  - results/20251217_125001/NYAD only.png
+  - results/20251217_125501/NAAD only.png
+  - results/20251217_125501/NYAD only.png
+  - results/20251217_125700/NAAD only.png
+  - results/20251217_125700/NYAD only.png
+  - results/20251217_130001/NAAD only.png
+  - results/20251217_130001/NYAD only.png
+  - results/20251217_130300/NAAD only.png
+  - results/20251217_130300/NYAD only.png
+  - results/20251217_130501/NAAD only.png
+  - results/20251217_130501/NYAD only.png
+  - results/20251217_130801/NYAD only.png
+  - results/20251217_131001/NAAD only.png
+  - results/20251217_131001/NYAD only.png
+  - results/20251217_131201/NAAD only.png
+  - results/20251217_131201/NYAD only.png
+  - results/20251217_133001/NAAD only.png
+  - results/20251217_133001/NYAD only.png
+  - results/20251217_150001/NAAD only.png
+  - results/20251217_150001/NYAD only.png
+  - results/20251217_170001/NAAD only.png
+  - results/20251217_170001/NYAD only.png
+  - results/20251217_180001/NAAD only.png
+  - results/20251217_180001/NYAD only.png
+  - results/20251217_190001/NAAD only.png
+  - results/20251217_190001/NYAD only.png
+  - results/20251218_115102/NAAD only.png
+  - results/20251218_115102/NYAD only.png
+  - results/20251218_115401/NAAD only.png
+  - results/20251218_115401/NYAD only.png
+  - results/20251218_123001/NAAD only.png
+  - results/20251218_123001/NYAD only.png
+  - results/20251218_124500/NAAD only.png
+  - results/20251218_124500/NYAD only.png
+  - results/20251218_125001/NAAD only.png
+  - results/20251218_125001/NYAD only.png
+  - results/20251218_125501/NAAD only.png
+  - results/20251218_125501/NYAD only.png
+  - results/20251218_125700/NAAD only.png
+  - results/20251218_125700/NYAD only.png
+  - results/20251218_130000/NAAD only.png
+  - results/20251218_130000/NYAD only.png
+  - results/20251218_130301/NAAD only.png
+  - results/20251218_130301/NYAD only.png
+  - results/20251218_130500/NAAD only.png
+  - results/20251218_130500/NYAD only.png
+  - results/20251218_130801/NAAD only.png
+  - results/20251218_130801/NYAD only.png
+  - results/20251218_131001/NAAD only.png
+  - results/20251218_131001/NYAD only.png
+  - results/20251218_131201/NAAD only.png
+  - results/20251218_131201/NYAD only.png
+  - results/20251218_133001/NAAD only.png
+  - results/20251218_133001/NYAD only.png
+  - results/20251218_150001/NAAD only.png
+  - results/20251218_150001/NYAD only.png
+  - results/20251218_170001/NAAD only.png
+  - results/20251218_170001/NYAD only.png
+  - results/20251218_180001/NAAD only.png
+  - results/20251218_180001/NYAD only.png
+  - results/20251218_190001/NAAD only.png
+  - results/20251218_190001/NYAD only.png
+  - results/20251219_115103/NAAD only.png
+  - results/20251219_115103/NYAD only.png
+  - results/20251219_115401/NAAD only.png
+  - results/20251219_115401/NYAD only.png
+  - results/20251219_123001/NAAD only.png
+  - results/20251219_123001/NYAD only.png
+  - results/20251219_124501/NAAD only.png
+  - results/20251219_124501/NYAD only.png
+  - results/20251219_125001/NAAD only.png
+  - results/20251219_125001/NYAD only.png
+  - results/20251219_125501/NAAD only.png
+  - results/20251219_125501/NYAD only.png
+  - results/20251219_125701/NAAD only.png
+  - results/20251219_125701/NYAD only.png
+  - results/20251219_130001/NAAD only.png
+  - results/20251219_130001/NYAD only.png
+  - results/20251219_130301/NAAD only.png
+  - results/20251219_130301/NYAD only.png
+  - results/20251219_130501/NAAD only.png
+  - results/20251219_130501/NYAD only.png
+  - results/20251219_130801/NAAD only.png
+  - results/20251219_130801/NYAD only.png
+  - results/20251219_131001/NAAD only.png
+  - results/20251219_131001/NYAD only.png
+  - results/20251219_131201/NAAD only.png
+  - results/20251219_131201/NYAD only.png
+  - results/20251219_133001/NAAD only.png
+  - results/20251219_133001/NYAD only.png
+  - results/20251219_150001/NAAD only.png
+  - results/20251219_150001/NYAD only.png
+  - results/20251219_170001/NAAD only.png
+  - results/20251219_170001/NYAD only.png
+  - results/20251219_180001/NAAD only.png
+  - results/20251219_180001/NYAD only.png
+  - results/20251219_190001/NAAD only.png
+  - results/20251219_190001/NYAD only.png
+  - results/20251219_230728/NAAD only.png
+  - results/20251219_230728/NYAD only.png

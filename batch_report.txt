@@ -1,0 +1,297 @@
+====================================================================================================
+BATCH OCR COMPARISON REPORT - Key Trading Indicators
+====================================================================================================
+Generated: 2025-12-26 11:38:30
+
+Total Images Processed: 154
+  - NAAD with EMA charts: 77
+  - NYAD with EMA charts: 77
+  - Successfully processed: 154
+  - Failed/Errors: 0
+
+OVERALL MATCH STATISTICS (Normalized Values):
+  Perfect Matches (5/5 indicators): 144 images (93.5%)
+  Partial Matches (1-4/5 indicators): 10 images (6.5%)
+
+INDICATOR-LEVEL ACCURACY:
+  Date            154/154 match (100.0%)
+  Symbol Daily    154/154 match (100.0%)
+  EMA(19)         154/154 match (100.0%)
+  EMA(39)         153/154 match (99.4%)
+  Close           64/73 match (87.7%)
+
+====================================================================================================
+FILES WITH DIFFERENCES (10 files)
+====================================================================================================
+
+[1] results/20251217_130001/NYAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NYAD (Daily) -197.00        $NYAD (Daily) -197.00        ✓    
+    EMA(19)         EMA(19) 28.36                EMA(19) 28.36                ✓    
+    EMA(39)         EMA(39) 45.82                EMA(39) 45.82                ✓    
+    Close           Close -                      Close -197.00                ✗    
+
+[2] results/20251217_130300/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1563.00       $NAAD (Daily) -1563.00       ✓    
+    EMA(19)         EMA(19) -215.46              EMA(19) -215.46              ✓    
+    EMA(39)         EMA(39) -113.81              EMA(39) -113.81              ✓    
+    Close           Close -                      Close -1563.00               ✗    
+
+[3] results/20251217_130801/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1599.00       $NAAD (Daily) -1599.00       ✓    
+    EMA(19)         EMA(19) -219.06              EMA(19) -219.06              ✓    
+    EMA(39)         EMA(39) -115.61              EMA(39) -115.61              ✓    
+    Close           Close -                      Close -1599.00               ✗    
+
+[4] results/20251217_131201/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1672.00       $NAAD (Daily) -1672.00       ✓    
+    EMA(19)         EMA(19) -226.36              EMA(19) -226.36              ✓    
+    EMA(39)         EMA(39) -119.26              EMA(39) -119.26              ✓    
+    Close           Close -                      Close -1672.00               ✗    
+
+[5] results/20251217_133001/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1620.00       $NAAD (Daily) -1620.00       ✓    
+    EMA(19)         EMA(19) -221.16              EMA(19) -221.16              ✓    
+    EMA(39)         EMA(39) -116.66              EMA(39) -116.66              ✓    
+    Close           Close -                      Close -1620.00               ✗    
+
+[6] results/20251217_150001/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1620.00       $NAAD (Daily) -1620.00       ✓    
+    EMA(19)         EMA(19) -221.16              EMA(19) -221.16              ✓    
+    EMA(39)         EMA(39) -116.66              EMA(39) -116.66              ✓    
+    Close           Close -                      Close -1620.00               ✗    
+
+[7] results/20251217_170001/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1662.00       $NAAD (Daily) -1662.00       ✓    
+    EMA(19)         EMA(19) -225.36              EMA(19) -225.36              ✓    
+    EMA(39)         EMA(39) -118.76              EMA(39) -118.76              ✓    
+    Close           Close -                      Close -1662.00               ✗    
+
+[8] results/20251217_180001/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1662.00       $NAAD (Daily) -1662.00       ✓    
+    EMA(19)         EMA(19) -225.36              EMA(19) -225.36              ✓    
+    EMA(39)         EMA(39) -118.76              EMA(39) -118.76              ✓    
+    Close           Close -                      Close -1662.00               ✗    
+
+[9] results/20251217_190001/NAAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: close
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            17-Dec-2025                  17-Dec-2025                  ✓    
+    Symbol Daily    $NAAD (Daily) -1662.00       $NAAD (Daily) -1662.00       ✓    
+    EMA(19)         EMA(19) -225.36              EMA(19) -225.36              ✓    
+    EMA(39)         EMA(39) -118.76              EMA(39) -118.76              ✓    
+    Close           Close -                      Close -1662.00               ✗    
+
+[10] results/20251219_130801/NYAD with EMA(19) and EMA(39).png
+    Match Rate: 4/5 (80.0%)
+    Mismatched Indicators: ema_39
+
+    Indicator       Azure (Normalized)           Google (Normalized)          Match
+    --------------------------------------------------------------------------------
+    Date            19-Dec-2025                  19-Dec-2025                  ✓    
+    Symbol Daily    $NYAD (Daily) 17.00          $NYAD (Daily) 17.00          ✓    
+    EMA(19)         EMA(19) 78.92                EMA(19) 78.92                ✓    
+    EMA(39)         EMA(39) 70                   EMA(39) 70.58                ✗    
+    Close           Close 17.00                  Close 17.00                  ✓    
+
+====================================================================================================
+PERFECT MATCHES (144 files)
+====================================================================================================
+
+All 5 indicators matched between Azure and Google Cloud Vision.
+
+Files:
+  - results/20251216_111508/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_111508/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_113253/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_113253/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_114525/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_114525/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_115215/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_115215/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_115401/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_115401/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_123001/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_123001/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_124501/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_124501/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_125000/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_125000/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_125500/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_125500/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_125701/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_125701/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_130001/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_130001/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_130301/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_130301/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_130501/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_130501/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_130800/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_130800/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_131000/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_131000/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_131201/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_131201/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_133001/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_133001/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_150001/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_150001/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_170001/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_170001/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_180001/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_180001/NYAD with EMA(19) and EMA(39).png
+  - results/20251216_190002/NAAD with EMA(19) and EMA(39).png
+  - results/20251216_190002/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_105532/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_105532/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_115101/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_115101/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_115401/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_115401/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_123001/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_123001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_124501/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_124501/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_125001/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_125001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_125501/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_125501/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_125700/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_125700/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_130001/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_130300/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_130501/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_130501/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_130801/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_131001/NAAD with EMA(19) and EMA(39).png
+  - results/20251217_131001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_131201/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_133001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_150001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_170001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_180001/NYAD with EMA(19) and EMA(39).png
+  - results/20251217_190001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_115102/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_115102/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_115401/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_115401/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_123001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_123001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_124500/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_124500/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_125001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_125001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_125501/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_125501/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_125700/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_125700/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_130000/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_130000/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_130301/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_130301/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_130500/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_130500/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_130801/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_130801/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_131001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_131001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_131201/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_131201/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_133001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_133001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_150001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_150001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_170001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_170001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_180001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_180001/NYAD with EMA(19) and EMA(39).png
+  - results/20251218_190001/NAAD with EMA(19) and EMA(39).png
+  - results/20251218_190001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_115103/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_115103/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_115401/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_115401/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_123001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_123001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_124501/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_124501/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_125001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_125001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_125501/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_125501/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_125701/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_125701/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_130001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_130001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_130301/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_130301/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_130501/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_130501/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_130801/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_131001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_131001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_131201/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_131201/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_133001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_133001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_150001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_150001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_170001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_170001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_180001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_180001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_190001/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_190001/NYAD with EMA(19) and EMA(39).png
+  - results/20251219_230728/NAAD with EMA(19) and EMA(39).png
+  - results/20251219_230728/NYAD with EMA(19) and EMA(39).png

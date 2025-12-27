@@ -1,0 +1,11 @@
+# StockCharts URLs with custom filenames
+# Format: filename, URL (auto-adds .png extension)
+NYAD only, https://stockcharts.com/sc3/ui/?s=%24NYAD&id=p31638690784
+NYADV only, https://stockcharts.com/sc3/ui/?s=%24NYADV&id=p31638690784
+NYDEC only, https://stockcharts.com/sc3/ui/?s=%24NYDEC&id=p31638690784
+NYAD with EMA(19) and EMA(39), https://stockcharts.com/sc3/ui/?s=%24NYAD&id=p79195811454&a=676360146
+NAAD only, https://stockcharts.com/sc3/ui/?s=%24NAAD&id=p22137964998
+New NAAD only, https://stockcharts.com/sc3/ui/?s=%24NAAD&id=p31638690784
+NAADV only, https://stockcharts.com/sc3/ui/?s=%24NAADV&id=p22137964998
+NADEC only, https://stockcharts.com/sc3/ui/?s=%24NADEC&id=p22137964998
+NAAD with EMA(19) and EMA(39), https://stockcharts.com/sc3/ui/?s=%24NAAD&id=p86647197291&a=954444795
